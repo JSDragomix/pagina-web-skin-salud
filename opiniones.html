@@ -10,93 +10,83 @@
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/opiniones.css">
 </head>
-<body>
-    <header class="header">
+<body id="inicio">
+    <header class="encabezado">
         <div class="logo">
             <a href="index.html" aria-label="SkinSalud - volver al inicio"><img src="imagenes/logo.jpeg" width="1776" height="592" alt="SkinSalud"></a>
         </div>
-        <nav class="nav" aria-label="Navegación principal">
+        <nav class="menu" aria-label="Navegación principal">
             <ul>
                 <li><a href="index.html">Inicio</a></li>
                 <li><a href="servicios.html">Servicios</a></li>
                 <li><a href="tratamientos.html">Tratamientos</a></li>
                 <li><a href="contactos.html">Contactos</a></li>
-                <li class="aqui"><a href="opiniones.html" aria-current="page">Opiniones</a></li>
+                <li><a href="opiniones.html" aria-current="page">Opiniones</a></li>
             </ul>
         </nav>
     </header>
 
-    <main class="opiniones-seccion">
-        <section class="bloque">
+    <main class="opiniones">
+        <section>
             <h2 class="titulo-seccion">Tu opinión nos importa</h2>
             <p class="subtitulo-seccion">Cuéntanos cómo fue tu experiencia o qué podemos mejorar. Leemos cada mensaje.</p>
 
-            <form id="form-opinion" action="https://api.web3forms.com/submit" method="POST">
+            <form class="formulario-opinion" action="https://api.web3forms.com/submit" method="POST">
                 <input type="hidden" name="access_key" value="589e05e4-12f1-4402-ba97-aeb3d67ecde8">
                 <textarea name="message" placeholder="Escribe tu opinión" aria-label="Tu comentario" required></textarea>
                 <button type="submit">Enviar</button>
             </form>
         </section>
 
-        <section class="bloque">
+        <section>
             <h2 class="titulo-seccion">Lo que dicen de nosotros</h2>
             <p class="subtitulo-seccion">Experiencias reales de quienes confiaron en SkinSalud.</p>
 
-            <div class="testimonios-grid">
-            <article class="testimonio">
-                <div class="estrellas" aria-label="5 de 5 estrellas">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-                <p class="testimonio-texto">Excelente atención y profesionalismo. Los tratamientos de restauración celular superaron mis expectativas. ¡100 % recomendados en Quíbor!</p>
-                <p class="testimonio-autor"></p>
-            </article>
+            <div class="testimonios">
+                <article class="testimonio">
+                    <div class="estrellas" role="img" aria-label="5 de 5 estrellas">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p>Excelente atención y profesionalismo. Los tratamientos de restauración celular superaron mis expectativas. ¡100 % recomendados en Quíbor!</p>
+                </article>
 
-            <article class="testimonio">
-                <div class="estrellas" aria-label="5 de 5 estrellas">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-                <p class="testimonio-texto">Vine por masajes terapéuticos postoperatorios y mi recuperación ha sido excelente. Un ambiente limpio, cálido y profesional.</p>
-                <p class="testimonio-autor"></p>
-            </article>
+                <article class="testimonio">
+                    <div class="estrellas" role="img" aria-label="5 de 5 estrellas">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p>Vine por masajes terapéuticos postoperatorios y mi recuperación ha sido excelente. Un ambiente limpio, cálido y profesional.</p>
+                </article>
 
-            <article class="testimonio">
-                <div class="estrellas" aria-label="5 de 5 estrellas">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-                <p class="testimonio-texto">¡Me encanta este centro estético! Desde que entras se siente un ambiente de paz y profesionalismo. ¡Mi piel lo agradece!</p>
-                <p class="testimonio-autor"></p>
-            </article>
+                <article class="testimonio">
+                    <div class="estrellas" role="img" aria-label="5 de 5 estrellas">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p>¡Me encanta este centro estético! Desde que entras se siente un ambiente de paz y profesionalismo. ¡Mi piel lo agradece!</p>
+                </article>
             </div>
         </section>
     </main>
 
-
-    <footer class="footer">
-        <div class="footer-contenedor">
-            <div class="footer-uni">
-                <img src="imagenes/logo_universidad.jpg" width="84" height="84" alt="Logo de la Universidad Politécnica Territorial Andrés Eloy Blanco (UPTAEB)">
-                <p class="footer-uni-nombre">Universidad Politécnica Territorial<br>"Andrés Eloy Blanco"</p>
+    <footer class="pie">
+        <div class="pie-contenido">
+            <div class="pie-universidad">
+                <img src="imagenes/logo-universidad.jpg" width="84" height="84" alt="Logo de la Universidad Politécnica Territorial Andrés Eloy Blanco (UPTAEB)">
+                <p>Universidad Politécnica Territorial<br>"Andrés Eloy Blanco"</p>
             </div>
 
-            <div class="footer-lema">
-                <p>Centro estético dedicado al cuidado de tu piel y bienestar.</p>
+            <p class="pie-lema">Centro estético dedicado al cuidado de tu piel y bienestar.</p>
 
-                <ul>
-                    <li class="regresar"><a href="opiniones.html"><strong>Regresar</strong></a></li>
-                </ul>
-            </div>
-
-            <nav class="footer-col" aria-label="Enlaces rápidos">
+            <nav class="pie-columna" aria-label="Enlaces rápidos">
                 <h3>Enlaces rápidos</h3>
                 <ul>
                     <li><a href="index.html">Inicio</a></li>
                     <li><a href="servicios.html">Servicios</a></li>
                     <li><a href="tratamientos.html">Tratamientos</a></li>
-                    <li><a href="contactos.html">Contactos</a>
-                    </li><li class="aqui-yo">Opiniones</li>
+                    <li><a href="contactos.html">Contactos</a></li>
+                    <li aria-current="page">Opiniones</li>
                 </ul>
             </nav>
 
-            <div class="footer-col">
+            <div class="pie-columna">
                 <h3>Desarrolladores</h3>
                 <ul>
                     <li>Johanny González</li>
                     <li>Samuel Mendoza</li>
-                </ul>   
+                </ul>
                 <h3>Tutor asesor</h3>
                 <ul>
                     <li>Ing. Hilario Ortiz</li>
@@ -104,9 +94,16 @@
             </div>
         </div>
 
-        <div class="footer-bottom">
-            <p>&copy; 2026 SkinSalud. Todos los derechos reservados.</p>
-        </div>
+        <p class="pie-derechos" id="final">&copy; 2026 SkinSalud. Todos los derechos reservados.</p>
     </footer>
+
+    <div class="flechas-pagina" role="group" aria-label="Desplazamiento de la página">
+        <a class="flecha-pagina" href="#inicio" aria-label="Subir al inicio de la página" title="Subir">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M5 15l7-7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a class="flecha-pagina" href="#final" aria-label="Bajar al final de la página" title="Bajar">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+    </div>
 </body>
 </html>

@@ -8,16 +8,16 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&amp;family=Playfair+Display:ital,wght@1,400;1,500&amp;family=Poppins:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/base.css">
-    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/inicio.css">
 </head>
-<body>
-    <header class="header">
+<body id="inicio">
+    <header class="encabezado">
         <div class="logo">
             <a href="index.html" aria-label="SkinSalud - volver al inicio"><img src="imagenes/logo.jpeg" width="1776" height="592" alt="SkinSalud"></a>
         </div>
-        <nav class="nav" aria-label="Navegación principal">
+        <nav class="menu" aria-label="Navegación principal">
             <ul>
-                <li class="aqui"><a href="index.html" aria-current="page">Inicio</a></li>
+                <li><a href="index.html" aria-current="page">Inicio</a></li>
                 <li><a href="servicios.html">Servicios</a></li>
                 <li><a href="tratamientos.html">Tratamientos</a></li>
                 <li><a href="contactos.html">Contactos</a></li>
@@ -26,108 +26,98 @@
         </nav>
     </header>
 
-    <section class="hero" aria-label="Presentación">
-        <div class="content">
-            <h1>Innovación y restauración celular al servicio de tu bienestar</h1>
-        </div>
+    <section class="portada" aria-label="Presentación">
+        <h1>Innovación y restauración celular al servicio de tu bienestar</h1>
     </section>
 
-    <main class="container">
+    <main class="contenedor">
         <section class="mision">
             <h2 class="titulo-seccion">Nuestra misión</h2>
-            <div class="mission-card">
+            <div class="tarjeta-mision">
                 <p>Lograr la recuperación integral de la salud cutánea de cada paciente mediante la evaluación detallada de su historial clínico, tratando las afecciones faciales y corporales como condiciones específicas.</p>
             </div>
         </section>
 
         <section class="historia">
-            <div class="historia-text">
-                <span class="fecha">Desde el 15 de noviembre de 2016</span>
-                <h2 class="titulo-seccion">Nuestra historia</h2>
-                <h4>Iniciamos operaciones con un propósito claro: El cuidado integral de la piel. Hoy la organización cuenta con una trayectoria consolidada en el sector estético. Nos destacamos por ofrecer soluciones avanzadas en restauración celular y rejuvenecimiento, con un enfoque profesional, ético y humano.</h4>
-            </div>
+            <span class="fecha-inicio">Desde el 15 de noviembre de 2016</span>
+            <h2 class="titulo-seccion">Nuestra historia</h2>
+            <p>Iniciamos operaciones con un propósito claro: El cuidado integral de la piel. Hoy la organización cuenta con una trayectoria consolidada en el sector estético. Nos destacamos por ofrecer soluciones avanzadas en restauración celular y rejuvenecimiento, con un enfoque profesional, ético y humano.</p>
         </section>
 
         <section class="galeria" aria-label="Galería de resultados">
             <h2 class="titulo-seccion">Resultados que hablan por sí solos</h2>
             <p class="subtitulo-seccion">Algunos de los cambios logrados por nuestros pacientes.</p>
             <div class="carrusel">
-                <input type="radio" name="carrusel" id="slide-1" class="carrusel-radio" checked>
-                <input type="radio" name="carrusel" id="slide-2" class="carrusel-radio">
-                <input type="radio" name="carrusel" id="slide-3" class="carrusel-radio">
-                <input type="radio" name="carrusel" id="slide-4" class="carrusel-radio">
-                <input type="radio" name="carrusel" id="slide-5" class="carrusel-radio">
-                <input type="radio" name="carrusel" id="slide-6" class="carrusel-radio">
+                <input type="radio" name="carrusel" id="diapositiva-1" class="carrusel-radio" checked>
+                <input type="radio" name="carrusel" id="diapositiva-2" class="carrusel-radio">
+                <input type="radio" name="carrusel" id="diapositiva-3" class="carrusel-radio">
+                <input type="radio" name="carrusel" id="diapositiva-4" class="carrusel-radio">
+                <input type="radio" name="carrusel" id="diapositiva-5" class="carrusel-radio">
+                <input type="radio" name="carrusel" id="diapositiva-6" class="carrusel-radio">
                 <div class="carrusel-ventana">
-                    <div class="carrusel-track">
-                        <figure class="slide"><img src="imagenes/galeria1.jpeg" alt="Resultado de tratamiento de volumen en labios" loading="lazy"></figure>
-                        <figure class="slide"><img src="imagenes/galeria2.jpeg" alt="Antes y después de tratamiento en la frente" loading="lazy"></figure>
-                        <figure class="slide"><img src="imagenes/galeria3.jpeg" alt="Antes y después de rejuvenecimiento de manos" loading="lazy"></figure>
-                        <figure class="slide"><img src="imagenes/galeria4.jpeg" alt="Tratamiento facial de limpieza y cuidado" loading="lazy"></figure>
-                        <figure class="slide"><img src="imagenes/galeria5.jpeg" alt="Masaje corporal con aceites" loading="lazy"></figure>
-                        <figure class="slide"><img src="imagenes/galeria6.jpeg" alt="Antes y después de tratamiento facial" loading="lazy"></figure>
+                    <div class="carrusel-pista">
+                        <figure class="diapositiva"><img src="imagenes/galeria1.jpeg" alt="Resultado de tratamiento de volumen en labios" loading="lazy"></figure>
+                        <figure class="diapositiva"><img src="imagenes/galeria2.jpeg" alt="Antes y después de tratamiento en la frente" loading="lazy"></figure>
+                        <figure class="diapositiva"><img src="imagenes/galeria3.jpeg" alt="Antes y después de rejuvenecimiento de manos" loading="lazy"></figure>
+                        <figure class="diapositiva"><img src="imagenes/galeria4.jpeg" alt="Tratamiento facial de limpieza y cuidado" loading="lazy"></figure>
+                        <figure class="diapositiva"><img src="imagenes/galeria5.jpeg" alt="Masaje corporal con aceites" loading="lazy"></figure>
+                        <figure class="diapositiva"><img src="imagenes/galeria6.jpeg" alt="Antes y después de tratamiento facial" loading="lazy"></figure>
                     </div>
-                   <!-- Flechas para slide 1 -->
-        <label for="slide-6" class="flecha prev nav-s1" aria-label="Anterior">&#10094;</label>
-        <label for="slide-2" class="flecha next nav-s1" aria-label="Siguiente">&#10095;</label>
-
-        <!-- Flechas para slide 2 -->
-        <label for="slide-1" class="flecha prev nav-s2" aria-label="Anterior">&#10094;</label>
-        <label for="slide-3" class="flecha next nav-s2" aria-label="Siguiente">&#10095;</label>
-
-        <!-- Flechas para slide 3 -->
-        <label for="slide-2" class="flecha prev nav-s3" aria-label="Anterior">&#10094;</label>
-        <label for="slide-4" class="flecha next nav-s3" aria-label="Siguiente">&#10095;</label>
-
-        <!-- Flechas para slide 4 -->
-        <label for="slide-3" class="flecha prev nav-s4" aria-label="Anterior">&#10094;</label>
-        <label for="slide-5" class="flecha next nav-s4" aria-label="Siguiente">&#10095;</label>
-
-        <!-- Flechas para slide 5 -->
-        <label for="slide-4" class="flecha prev nav-s5" aria-label="Anterior">&#10094;</label>
-        <label for="slide-6" class="flecha next nav-s5" aria-label="Siguiente">&#10095;</label>
-
-        <!-- Flechas para slide 6 -->
-        <label for="slide-5" class="flecha prev nav-s6" aria-label="Anterior">&#10094;</label>
-        <label for="slide-1" class="flecha next nav-s6" aria-label="Siguiente">&#10095;</label>
+                    <div class="carrusel-flechas flechas-1">
+                        <label for="diapositiva-6" class="carrusel-flecha anterior" aria-label="Anterior">&#10094;</label>
+                        <label for="diapositiva-2" class="carrusel-flecha siguiente" aria-label="Siguiente">&#10095;</label>
+                    </div>
+                    <div class="carrusel-flechas flechas-2">
+                        <label for="diapositiva-1" class="carrusel-flecha anterior" aria-label="Anterior">&#10094;</label>
+                        <label for="diapositiva-3" class="carrusel-flecha siguiente" aria-label="Siguiente">&#10095;</label>
+                    </div>
+                    <div class="carrusel-flechas flechas-3">
+                        <label for="diapositiva-2" class="carrusel-flecha anterior" aria-label="Anterior">&#10094;</label>
+                        <label for="diapositiva-4" class="carrusel-flecha siguiente" aria-label="Siguiente">&#10095;</label>
+                    </div>
+                    <div class="carrusel-flechas flechas-4">
+                        <label for="diapositiva-3" class="carrusel-flecha anterior" aria-label="Anterior">&#10094;</label>
+                        <label for="diapositiva-5" class="carrusel-flecha siguiente" aria-label="Siguiente">&#10095;</label>
+                    </div>
+                    <div class="carrusel-flechas flechas-5">
+                        <label for="diapositiva-4" class="carrusel-flecha anterior" aria-label="Anterior">&#10094;</label>
+                        <label for="diapositiva-6" class="carrusel-flecha siguiente" aria-label="Siguiente">&#10095;</label>
+                    </div>
+                    <div class="carrusel-flechas flechas-6">
+                        <label for="diapositiva-5" class="carrusel-flecha anterior" aria-label="Anterior">&#10094;</label>
+                        <label for="diapositiva-1" class="carrusel-flecha siguiente" aria-label="Siguiente">&#10095;</label>
+                    </div>
                 </div>
             </div>
         </section>
     </main>
 
-
-    <footer class="footer">
-        <div class="footer-contenedor">
-            <div class="footer-uni">
-                <img src="imagenes/logo_universidad.jpg" width="84" height="84" alt="Logo de la Universidad Politécnica Territorial Andrés Eloy Blanco (UPTAEB)">
-                <p class="footer-uni-nombre">Universidad Politécnica Territorial<br>"Andrés Eloy Blanco"</p>
+    <footer class="pie">
+        <div class="pie-contenido">
+            <div class="pie-universidad">
+                <img src="imagenes/logo-universidad.jpg" width="84" height="84" alt="Logo de la Universidad Politécnica Territorial Andrés Eloy Blanco (UPTAEB)">
+                <p>Universidad Politécnica Territorial<br>"Andrés Eloy Blanco"</p>
             </div>
 
-            <div class="footer-lema">
-                <p>Centro estético dedicado al cuidado de tu piel y bienestar.</p>
+            <p class="pie-lema">Centro estético dedicado al cuidado de tu piel y bienestar.</p>
 
-                <ul>
-                    <li class="regresar"><a href="index.html"><strong>Regresar</strong></a></li>
-                </ul>
-            </div>
-
-            <nav class="footer-col" aria-label="Enlaces rápidos">
+            <nav class="pie-columna" aria-label="Enlaces rápidos">
                 <h3>Enlaces rápidos</h3>
                 <ul>
-                    <li class="aqui-yo">Inicio</li>
+                    <li aria-current="page">Inicio</li>
                     <li><a href="servicios.html">Servicios</a></li>
                     <li><a href="tratamientos.html">Tratamientos</a></li>
                     <li><a href="contactos.html">Contactos</a></li>
                     <li><a href="opiniones.html">Opiniones</a></li>
-                                   </ul>
+                </ul>
             </nav>
 
-            <div class="footer-col">
+            <div class="pie-columna">
                 <h3>Desarrolladores</h3>
                 <ul>
                     <li>Johanny González</li>
                     <li>Samuel Mendoza</li>
-                </ul>   
+                </ul>
                 <h3>Tutor asesor</h3>
                 <ul>
                     <li>Ing. Hilario Ortiz</li>
@@ -135,9 +125,16 @@
             </div>
         </div>
 
-        <div class="footer-bottom">
-            <p>&copy; 2026 SkinSalud. Todos los derechos reservados.</p>
-        </div>
+        <p class="pie-derechos" id="final">&copy; 2026 SkinSalud. Todos los derechos reservados.</p>
     </footer>
+
+    <div class="flechas-pagina" role="group" aria-label="Desplazamiento de la página">
+        <a class="flecha-pagina" href="#inicio" aria-label="Subir al inicio de la página" title="Subir">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M5 15l7-7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a class="flecha-pagina" href="#final" aria-label="Bajar al final de la página" title="Bajar">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+    </div>
 </body>
 </html>
