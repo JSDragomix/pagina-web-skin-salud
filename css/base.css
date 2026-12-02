@@ -1,8 +1,6 @@
-/* ==========================================================
-   BASE · Estilos compartidos por todas las páginas
-   ========================================================== */
+/* BASE: estilos compartidos por todas las páginas */
 
-/* ---------- Variables y reinicio ---------- */
+/* Variables: colores y tipografías que se reutilizan en toda la página */
 :root {
   --verde-oscuro: #006600;
   --verde: #66cc33;
@@ -17,6 +15,7 @@
   --fuente-texto: "Poppins", "Segoe UI", Arial, sans-serif;
 }
 
+/* Reinicio: quita márgenes y hace que el tamaño de las cajas incluya el relleno */
 *,
 *::before,
 *::after {
@@ -25,8 +24,10 @@
   box-sizing: border-box;
 }
 
+/* Desplazamiento suave al usar las flechas de subir/bajar */
 html { scroll-behavior: smooth; }
 
+/* Fuente, color y fondo general de todas las páginas */
 body {
   font-family: var(--fuente-texto);
   color: var(--texto);
@@ -35,9 +36,10 @@ body {
   -webkit-text-size-adjust: 100%;
 }
 
+/* Las imágenes nunca se salen de su contenedor */
 img { max-width: 100%; height: auto; }
 
-/* ---------- Encabezado y menú ---------- */
+/* ENCABEZADO: franja superior con el logo a la izquierda y el menú a la derecha */
 .encabezado {
   display: flex;
   justify-content: space-between;
@@ -49,8 +51,10 @@ img { max-width: 100%; height: auto; }
   box-shadow: 0 2px 10px rgba(0, 80, 40, 0.12), 0 3px 0 #ffffff;
 }
 
+/* El enlace del logo se ajusta al tamaño de la imagen */
 .logo a { display: inline-block; line-height: 0; }
 
+/* Tamaño del logo; "multiply" funde el fondo blanco de la imagen con el verde */
 .logo img {
   display: block;
   width: 210px;
@@ -58,6 +62,7 @@ img { max-width: 100%; height: auto; }
   mix-blend-mode: multiply;
 }
 
+/* MENÚ: lista de enlaces en fila que baja de línea si no cabe */
 .menu ul {
   display: flex;
   flex-wrap: wrap;
@@ -66,6 +71,7 @@ img { max-width: 100%; height: auto; }
   list-style: none;
 }
 
+/* Cada enlace del menú (el borde transparente evita que salte al marcarse) */
 .menu a {
   --relleno: 7px;
   position: relative;
@@ -80,9 +86,10 @@ img { max-width: 100%; height: auto; }
   transition: color 0.25s ease;
 }
 
+/* Al pasar el cursor, el enlace se pone verde */
 .menu a:hover { color: var(--verde-oscuro); }
 
-/* Página actual: marco blanco brillante y subrayado */
+/* Enlace de la página actual: marco blanco brillante */
 .menu a[aria-current="page"] {
   color: var(--verde-oscuro);
   font-weight: 600;
@@ -92,6 +99,7 @@ img { max-width: 100%; height: auto; }
   box-shadow: 0 0 10px 2px rgba(255, 255, 255, 0.85);
 }
 
+/* Línea verde debajo del enlace de la página actual */
 .menu a[aria-current="page"]::after {
   content: "";
   position: absolute;
@@ -103,7 +111,7 @@ img { max-width: 100%; height: auto; }
   background-color: var(--verde-oscuro);
 }
 
-/* ---------- Títulos y textos de sección ---------- */
+/* TÍTULOS: letra manuscrita verde compartida por títulos y categorías */
 .titulo-seccion,
 .categoria-titulo {
   font-family: var(--fuente-titulo);
@@ -118,6 +126,7 @@ img { max-width: 100%; height: auto; }
   text-align: center;
 }
 
+/* Rayita decorativa degradada debajo del título */
 .titulo-seccion::after {
   content: "";
   display: block;
@@ -128,6 +137,7 @@ img { max-width: 100%; height: auto; }
   background: linear-gradient(90deg, var(--verde), var(--menta));
 }
 
+/* Texto en cursiva que explica la sección */
 .subtitulo-seccion {
   max-width: 720px;
   margin: 14px auto 32px;
@@ -137,6 +147,7 @@ img { max-width: 100%; height: auto; }
   color: var(--texto-suave);
 }
 
+/* Título de categoría con línea inferior (página Tratamientos) */
 .categoria-titulo {
   position: relative;
   margin: 44px 0 24px;
@@ -145,6 +156,7 @@ img { max-width: 100%; height: auto; }
   border-bottom: 2px solid var(--menta);
 }
 
+/* Tramo verde más fuerte sobre la línea de la categoría */
 .categoria-titulo::after {
   content: "";
   position: absolute;
@@ -155,6 +167,7 @@ img { max-width: 100%; height: auto; }
   background: var(--verde);
 }
 
+/* Nota pequeña al pie de las listas de precios */
 .nota-precios {
   margin-top: 34px;
   font-size: 0.82rem;
@@ -171,7 +184,7 @@ img { max-width: 100%; height: auto; }
   text-justify: inter-word;
 }
 
-/* ---------- Botón ---------- */
+/* BOTÓN: píldora verde reutilizable */
 .boton {
   display: inline-block;
   padding: 11px 24px;
@@ -184,13 +197,14 @@ img { max-width: 100%; height: auto; }
   transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
 }
 
+/* Al pasar el cursor el botón se eleva y cambia de verde */
 .boton:hover {
   background-color: var(--verde-medio);
   transform: translateY(-2px);
   box-shadow: 0 8px 18px rgba(0, 102, 0, 0.25);
 }
 
-/* ---------- Pie de página ---------- */
+/* PIE DE PÁGINA: franja verde inferior */
 .pie {
   padding: 14px 5% 8px;
   background-color: var(--verde-oscuro);
@@ -198,6 +212,7 @@ img { max-width: 100%; height: auto; }
   font-size: 12.5px;
 }
 
+/* Cuadrícula de 4 columnas: universidad, lema, enlaces y desarrolladores */
 .pie-contenido {
   display: grid;
   grid-template-columns: max-content 1.2fr 1fr minmax(max-content, 1fr);
@@ -207,6 +222,7 @@ img { max-width: 100%; height: auto; }
   margin: 0 auto;
 }
 
+/* Logo y nombre de la universidad en fila */
 .pie-universidad {
   display: flex;
   flex-direction: row;
@@ -215,6 +231,7 @@ img { max-width: 100%; height: auto; }
   text-align: left;
 }
 
+/* Tamaño fijo del logo de la universidad */
 .pie-universidad img {
   width: 72px;
   height: 72px;
@@ -222,12 +239,14 @@ img { max-width: 100%; height: auto; }
   object-fit: contain;
 }
 
+/* Nombre de la universidad */
 .pie-universidad p {
   font-size: 12px;
   line-height: 1.35;
   color: #ecf8ee;
 }
 
+/* Lema del centro en cursiva */
 .pie-lema {
   font-family: var(--fuente-lema);
   font-size: 0.95rem;
@@ -237,6 +256,7 @@ img { max-width: 100%; height: auto; }
   color: #f1fff3;
 }
 
+/* Subtítulos del pie en mayúsculas */
 .pie h3 {
   margin-bottom: 5px;
   font-size: 12px;
@@ -246,17 +266,26 @@ img { max-width: 100%; height: auto; }
   color: #bff0c6;
 }
 
+/* Listas del pie sin viñetas */
 .pie ul { list-style: none; }
+
+/* Interlineado de los elementos de las listas del pie */
 .pie li { line-height: 1.5; }
+
+/* Evita que los textos de las columnas se partan en dos líneas */
 .pie-columna li { white-space: nowrap; }
+
+/* Separación entre listas de una misma columna */
 .pie-columna ul + h3 { margin-top: 5px; }
 
+/* Enlaces blancos del pie */
 .pie a {
   color: #ffffff;
   text-decoration: none;
   transition: color 0.2s ease;
 }
 
+/* Al pasar el cursor se aclaran y se subrayan */
 .pie a:hover { color: #9dffb0; text-decoration: underline; }
 
 /* Página actual en el pie: píldora blanca */
@@ -269,6 +298,7 @@ img { max-width: 100%; height: auto; }
   font-weight: 700;
 }
 
+/* Línea de derechos reservados */
 .pie-derechos {
   max-width: 1100px;
   margin: 10px auto 0;
@@ -278,7 +308,7 @@ img { max-width: 100%; height: auto; }
   text-align: center;
 }
 
-/* ---------- Flechas flotantes (subir / bajar) ---------- */
+/* FLECHAS FLOTANTES: contenedor fijo en la esquina inferior derecha */
 .flechas-pagina {
   position: fixed;
   right: 18px;
@@ -289,6 +319,7 @@ img { max-width: 100%; height: auto; }
   gap: 6px;
 }
 
+/* Botón cuadrado verde de subir o bajar */
 .flecha-pagina {
   display: flex;
   align-items: center;
@@ -302,18 +333,31 @@ img { max-width: 100%; height: auto; }
   transition: background-color 0.2s ease, transform 0.2s ease;
 }
 
+/* Dibujo de la flecha (trazo blanco redondeado) */
+.flecha-pagina svg {
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Al pasar el cursor o enfocar con teclado, la flecha se aclara */
 .flecha-pagina:hover,
 .flecha-pagina:focus-visible {
   background-color: #3fb03f;
   transform: translateY(-1px);
 }
 
+/* Contorno visible para quien navega con teclado */
 .flecha-pagina:focus-visible {
   outline: 3px solid #ffffff;
   outline-offset: 2px;
 }
 
-/* ---------- Adaptación a pantallas pequeñas ---------- */
+/* PANTALLAS PEQUEÑAS: el pie pasa a 2 columnas */
 @media (max-width: 900px) {
   .pie-contenido {
     grid-template-columns: 1fr 1fr;
@@ -321,6 +365,7 @@ img { max-width: 100%; height: auto; }
   }
 }
 
+/* Encabezado en columna: logo arriba y menú centrado debajo */
 @media (max-width: 768px) {
   .encabezado {
     flex-direction: column;
@@ -331,6 +376,7 @@ img { max-width: 100%; height: auto; }
   .menu ul { justify-content: center; }
 }
 
+/* Móviles: pie en 1 columna y flechas más pequeñas */
 @media (max-width: 560px) {
   .menu a { --relleno: 5px; font-size: 14px; }
 

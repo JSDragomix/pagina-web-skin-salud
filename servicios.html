@@ -1,20 +1,26 @@
 <!DOCTYPE html>
 <html lang="es">
+<!-- CABECERA: datos que el navegador usa pero que no se ven en la página -->
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>SkinSalud | Servicios</title>
+    <!-- Tipografías de Google Fonts (Kaushan Script, Playfair Display y Poppins) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&amp;family=Playfair+Display:ital,wght@1,400;1,500&amp;family=Poppins:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+    <!-- Hojas de estilo: base (compartida) + la propia de esta página -->
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/servicios.css">
 </head>
+<!-- CUERPO: todo lo que se ve; el id "inicio" es el destino de la flecha de subir -->
 <body id="inicio">
+    <!-- ENCABEZADO: logo y menú de navegación -->
     <header class="encabezado">
         <div class="logo">
             <a href="index.html" aria-label="SkinSalud - volver al inicio"><img src="imagenes/logo.jpeg" width="1776" height="592" alt="SkinSalud"></a>
         </div>
+        <!-- Menú principal; aria-current marca la página donde estás -->
         <nav class="menu" aria-label="Navegación principal">
             <ul>
                 <li><a href="index.html">Inicio</a></li>
@@ -26,14 +32,18 @@
         </nav>
     </header>
 
+    <!-- CONTENIDO PRINCIPAL -->
     <main>
+        <!-- Panel central -->
         <div class="panel">
             <div class="panel-titulo">
                 <h2 class="titulo-seccion">Relajación y bienestar</h2>
                 <p>Tu piel es única, por eso diseñamos soluciones personalizadas para devolverle su frescura natural.</p>
             </div>
 
+            <!-- Zona de elección: lista a la izquierda, imagen a la derecha -->
             <div class="reserva">
+                <!-- LISTA: cada servicio es un botón de opción (solo uno marcado a la vez); el CSS muestra su descripción -->
                 <div class="servicios" role="radiogroup" aria-label="Servicios disponibles">
                 <label class="servicio">
                     <input type="radio" name="servicio" value="relajante" checked>
@@ -68,6 +78,7 @@
                 </label>
                 </div>
 
+                <!-- IMÁGENES: el CSS muestra solo la del servicio marcado (vista-relajante, vista-terapeutico...) -->
                 <div class="vistas">
                 <figure class="vista vista-relajante"><img src="imagenes/masaje.jpeg" alt="Masajes relajantes"><figcaption>Masajes relajantes</figcaption></figure>
                 <figure class="vista vista-terapeutico"><img src="imagenes/terapeutico.jpeg" alt="Masajes terapéuticos"><figcaption>Masajes terapéuticos</figcaption></figure>
@@ -80,6 +91,7 @@
         </div>
     </main>
 
+    <!-- PIE DE PÁGINA: universidad, lema, enlaces rápidos y créditos -->
     <footer class="pie">
         <div class="pie-contenido">
             <div class="pie-universidad">
@@ -113,15 +125,17 @@
             </div>
         </div>
 
+        <!-- Derechos reservados; el id "final" es el destino de la flecha de bajar -->
         <p class="pie-derechos" id="final">&copy; 2026 SkinSalud. Todos los derechos reservados.</p>
     </footer>
 
+    <!-- FLECHAS FLOTANTES: suben al inicio o bajan al final de la página -->
     <div class="flechas-pagina" role="group" aria-label="Desplazamiento de la página">
         <a class="flecha-pagina" href="#inicio" aria-label="Subir al inicio de la página" title="Subir">
-            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M5 15l7-7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M5 15l7-7 7 7"/></svg>
         </a>
         <a class="flecha-pagina" href="#final" aria-label="Bajar al final de la página" title="Bajar">
-            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></svg>
         </a>
     </div>
 </body>

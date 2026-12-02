@@ -1,15 +1,16 @@
-/* ==========================================================
-   TRATAMIENTOS
-   ========================================================== */
+/* TRATAMIENTOS: cuadrícula de tarjetas */
 
+/* Fondo de la página */
 body { background-color: #f2f7f4; }
 
+/* Ancho máximo del contenido */
 .tratamientos {
   max-width: 1200px;
   margin: 0 auto;
   padding: 40px 5% 56px;
 }
 
+/* CUADRÍCULA: tarjetas que se acomodan solas según el ancho */
 .cuadricula {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
@@ -17,7 +18,7 @@ body { background-color: #f2f7f4; }
   align-items: start;
 }
 
-/* ---------- Tarjeta de tratamiento ---------- */
+/* TARJETA de tratamiento: foto con texto encima */
 .tarjeta {
   position: relative;
   overflow: hidden;
@@ -27,11 +28,13 @@ body { background-color: #f2f7f4; }
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
+/* Se eleva al pasar el cursor */
 .tarjeta:hover {
   transform: translateY(-5px);
   box-shadow: 0 10px 24px rgba(0, 60, 25, 0.22);
 }
 
+/* Foto a tamaño completo */
 .tarjeta img {
   display: block;
   width: 100%;
@@ -40,8 +43,10 @@ body { background-color: #f2f7f4; }
   transition: transform 0.4s ease;
 }
 
+/* Zoom suave de la foto */
 .tarjeta:hover img { transform: scale(1.07); }
 
+/* Franja oscura inferior con el nombre */
 .tarjeta-info {
   position: absolute;
   left: 0;
@@ -52,6 +57,7 @@ body { background-color: #f2f7f4; }
   color: #ffffff;
 }
 
+/* Nombre del tratamiento */
 .tarjeta-info h4 {
   font-family: var(--fuente-titulo);
   font-size: 1.3rem;
@@ -60,7 +66,7 @@ body { background-color: #f2f7f4; }
   text-shadow: 0 1px 4px rgba(0, 0, 0, 0.6);
 }
 
-/* Descripción y precio aparecen al pasar el cursor */
+/* Descripción y precio, ocultos... */
 .tarjeta-detalle {
   max-height: 0;
   overflow: hidden;
@@ -71,13 +77,14 @@ body { background-color: #f2f7f4; }
   transition: max-height 0.4s ease, opacity 0.3s ease, margin-top 0.3s ease;
 }
 
+/* ...visibles al pasar el cursor */
 .tarjeta:hover .tarjeta-detalle {
   max-height: 120px;
   margin-top: 8px;
   opacity: 1;
 }
 
-/* ---------- Franja "Consultar ahora" ---------- */
+/* FRANJA "Consultar ahora" que ocupa todo el ancho de la cuadrícula */
 .consultar {
   grid-column: 1 / -1;
   display: flex;
@@ -92,6 +99,7 @@ body { background-color: #f2f7f4; }
   box-shadow: 0 8px 22px rgba(0, 100, 40, 0.10);
 }
 
+/* Título de la franja */
 .consultar h4 {
   font-family: var(--fuente-titulo);
   font-size: clamp(1.15rem, 2.6vw, 1.45rem);
@@ -99,12 +107,14 @@ body { background-color: #f2f7f4; }
   color: var(--verde-oscuro);
 }
 
+/* Texto de la franja */
 .consultar p {
   margin-top: 4px;
   font-size: 0.92rem;
   color: #2c4a37;
 }
 
+/* Botón con flecha */
 .consultar .boton {
   display: inline-flex;
   align-items: center;
@@ -113,15 +123,17 @@ body { background-color: #f2f7f4; }
   font-size: 1rem;
 }
 
+/* La flecha se mueve al pasar el cursor */
 .consultar .boton span { transition: transform 0.2s ease; }
 .consultar .boton:hover span { transform: translateX(5px); }
 
-/* ---------- Pantallas táctiles y pequeñas ---------- */
+/* PANTALLAS TÁCTILES: sin cursor, los detalles quedan siempre visibles */
 @media (hover: none) {
   .tarjeta-detalle { max-height: 120px; margin-top: 8px; opacity: 1; }
   .tarjeta img { height: 300px; }
 }
 
+/* Móviles: una columna */
 @media (max-width: 600px) {
   .tratamientos { padding: 28px 16px 44px; }
   .cuadricula { grid-template-columns: 1fr; }

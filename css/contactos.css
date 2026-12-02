@@ -1,7 +1,6 @@
-/* ==========================================================
-   CONTACTOS
-   ========================================================== */
+/* CONTACTOS: tarjeta con mapa, datos e iconos */
 
+/* Fondo degradado y pie siempre al final de la pantalla */
 body {
   display: flex;
   flex-direction: column;
@@ -9,6 +8,7 @@ body {
   background: linear-gradient(180deg, #f3faf6 0%, #e9f6ee 100%);
 }
 
+/* Zona principal centrada */
 .contacto {
   flex: 1;
   display: flex;
@@ -17,6 +17,7 @@ body {
   padding: 40px 20px 52px;
 }
 
+/* TARJETA blanca con los datos de contacto */
 .tarjeta-contacto {
   width: 100%;
   max-width: 820px;
@@ -28,6 +29,7 @@ body {
   box-shadow: 0 8px 24px rgba(0, 60, 25, 0.10);
 }
 
+/* Título de la tarjeta alineado a la izquierda */
 .tarjeta-contacto .titulo-seccion {
   margin-bottom: 8px;
   font-size: clamp(1.4rem, 3.2vw, 1.8rem);
@@ -36,12 +38,14 @@ body {
 
 .tarjeta-contacto .titulo-seccion::after { margin-left: 0; }
 
+/* Texto introductorio */
 .descripcion {
   margin-bottom: 24px;
   font-size: 0.92rem;
   color: #26332b;
 }
 
+/* Mapa flotando a la derecha; el texto lo rodea */
 .mapa {
   float: right;
   width: 300px;
@@ -52,7 +56,7 @@ body {
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
 }
 
-/* ---------- Datos de contacto ---------- */
+/* DATOS: cada fila lleva icono a la izquierda y texto a la derecha */
 .dato {
   display: flex;
   align-items: flex-start;
@@ -61,16 +65,21 @@ body {
 
 .dato:last-child { margin-bottom: 0; }
 
+/* Caja del icono (no se encoge, así los textos quedan alineados) */
 .icono {
   display: flex;
   justify-content: center;
+  flex-shrink: 0;
   width: 32px;
   margin-top: 4px;
   color: var(--verde-medio);
   font-size: 1.15rem;
 }
 
+/* ICONOS: dibujos SVG del tamaño de la letra y del color del texto */
 .icono svg,
+
+/* Botón circular de red social */
 .red svg {
   display: block;
   width: 1em;
@@ -78,6 +87,7 @@ body {
   fill: currentColor;
 }
 
+/* Título de cada dato (Ubicación, Horario...) */
 .dato h3 {
   margin-bottom: 2px;
   font-size: 1.1rem;
@@ -85,8 +95,10 @@ body {
   color: var(--verde-medio);
 }
 
+/* Texto de cada dato */
 .dato p { font-size: 0.98rem; }
 
+/* Fila de botones de redes sociales */
 .redes {
   display: flex;
   gap: 12px;
@@ -107,11 +119,16 @@ body {
   transition: background-color 0.2s, color 0.2s, transform 0.2s;
 }
 
+/* Al pasar el cursor el botón se eleva */
 .red:hover { transform: translateY(-2px); }
+
+/* Instagram se pone rosado */
 .red-instagram:hover { background-color: #e1306c; color: #ffffff; }
+
+/* WhatsApp se pone verde */
 .red-whatsapp:hover { background-color: #25d366; color: #ffffff; }
 
-/* ---------- Adaptación a pantallas pequeñas ---------- */
+/* PANTALLAS PEQUEÑAS: el mapa ocupa todo el ancho y arriba del texto */
 @media (max-width: 640px) {
   .contacto { padding: 28px 14px 40px; }
 
