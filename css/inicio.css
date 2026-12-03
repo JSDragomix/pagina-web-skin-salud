@@ -1,6 +1,3 @@
-/* INICIO: portada, misión, historia y carrusel */
-
-/* PORTADA: imagen de fondo con capa verde para que el título se lea */
 .portada {
   display: flex;
   align-items: center;
@@ -14,7 +11,6 @@
     url("../imagenes/portada.jpg") center 35% / cover no-repeat;
 }
 
-/* Título principal sobre la portada */
 .portada h1 {
   max-width: 800px;
   font-family: var(--fuente-titulo);
@@ -24,20 +20,17 @@
   text-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
 }
 
-/* Ancho máximo del contenido de Inicio */
 .contenedor {
   max-width: 1100px;
   margin: 0 auto;
   padding: 56px 20px 64px;
 }
 
-/* MISIÓN: sección centrada */
 .mision {
   margin-bottom: 64px;
   text-align: center;
 }
 
-/* Tarjeta blanca con bordes verdes laterales */
 .tarjeta-mision {
   margin-top: 28px;
   padding: 36px;
@@ -50,7 +43,6 @@
   text-align: left;
 }
 
-/* HISTORIA: caja de fondo suave */
 .historia {
   padding: 44px clamp(22px, 5vw, 56px);
   border-radius: 16px;
@@ -58,7 +50,6 @@
   text-align: center;
 }
 
-/* Etiqueta verde con la fecha de inicio */
 .fecha-inicio {
   display: inline-block;
   margin-bottom: 14px;
@@ -70,16 +61,11 @@
   font-weight: 600;
 }
 
-/* Menos espacio bajo el título de historia */
 .historia .titulo-seccion { margin-bottom: 18px; }
-
-/* Texto de historia en negrita */
 .historia p { font-weight: 700; }
 
-/* GALERÍA: separación superior */
 .galeria { margin-top: 72px; }
 
-/* CARRUSEL (sin JavaScript): --por-vista = fotos visibles, --maximo = cuántos pasos puede avanzar */
 .carrusel {
   --por-vista: 3;
   --maximo: 3;
@@ -89,7 +75,6 @@
   margin-top: 28px;
 }
 
-/* Los botones de opción están ocultos; cada uno representa una diapositiva */
 .carrusel-radio {
   position: absolute;
   width: 0;
@@ -98,14 +83,12 @@
   pointer-events: none;
 }
 
-/* Ventana que recorta lo que sobresale de la pista */
 .carrusel-ventana {
   position: relative;
   overflow: hidden;
   border-radius: 14px;
 }
 
-/* Pista con todas las fotos en fila; se desliza según --posicion */
 .carrusel-pista {
   display: flex;
   gap: var(--hueco);
@@ -113,7 +96,6 @@
   transition: transform 0.45s ease-in-out;
 }
 
-/* Cada foto: ocupa 1/--por-vista del ancho */
 .diapositiva {
   flex: 0 0 calc((100% - var(--hueco) * (var(--por-vista) - 1)) / var(--por-vista));
   aspect-ratio: 4 / 5;
@@ -123,7 +105,6 @@
   box-shadow: 0 6px 18px rgba(0, 60, 25, 0.12);
 }
 
-/* La foto rellena el marco sin deformarse */
 .diapositiva img {
   display: block;
   width: 100%;
@@ -132,13 +113,10 @@
   transition: transform 0.5s ease;
 }
 
-/* Pequeño zoom al pasar el cursor */
 .diapositiva:hover img { transform: scale(1.05); }
 
-/* Los pares de flechas están ocultos... */
 .carrusel-flechas { display: none; }
 
-/* Botón circular de flecha (es un label que marca el radio siguiente/anterior) */
 .carrusel-flecha {
   position: absolute;
   top: 50%;
@@ -158,19 +136,14 @@
   transition: background 0.2s ease, color 0.2s ease;
 }
 
-/* Flecha invertida al pasar el cursor */
 .carrusel-flecha:hover {
   background: var(--verde-oscuro);
   color: #ffffff;
 }
 
-/* Flecha izquierda */
 .carrusel-flecha.anterior { left: 10px; }
-
-/* Flecha derecha */
 .carrusel-flecha.siguiente { right: 10px; }
 
-/* Cuánto se desliza la pista según la diapositiva marcada */
 #diapositiva-1:checked ~ .carrusel-ventana { --posicion: 0; }
 #diapositiva-2:checked ~ .carrusel-ventana { --posicion: 1; }
 #diapositiva-3:checked ~ .carrusel-ventana { --posicion: 2; }
@@ -178,7 +151,6 @@
 #diapositiva-5:checked ~ .carrusel-ventana { --posicion: 4; }
 #diapositiva-6:checked ~ .carrusel-ventana { --posicion: 5; }
 
-/* ...y solo se muestra el par de flechas de la diapositiva activa */
 #diapositiva-1:checked ~ .carrusel-ventana .flechas-1,
 #diapositiva-2:checked ~ .carrusel-ventana .flechas-2,
 #diapositiva-3:checked ~ .carrusel-ventana .flechas-3,
@@ -186,12 +158,10 @@
 #diapositiva-5:checked ~ .carrusel-ventana .flechas-5,
 #diapositiva-6:checked ~ .carrusel-ventana .flechas-6 { display: contents; }
 
-/* PANTALLAS PEQUEÑAS: 2 fotos a la vez en tableta */
 @media (max-width: 900px) {
   .carrusel { --por-vista: 2; --maximo: 4; }
 }
 
-/* 1 foto a la vez en móvil y menos relleno */
 @media (max-width: 600px) {
   .carrusel { --por-vista: 1; --maximo: 5; }
   .diapositiva { aspect-ratio: 1 / 1; }
@@ -200,7 +170,6 @@
   .historia { padding: 32px 20px; }
 }
 
-/* Sin animaciones para quien las tiene desactivadas en su dispositivo */
 @media (prefers-reduced-motion: reduce) {
   .carrusel-pista,
   .diapositiva img,

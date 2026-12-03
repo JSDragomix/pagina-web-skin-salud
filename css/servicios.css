@@ -1,12 +1,7 @@
-/* SERVICIOS: lista de servicios con imagen que cambia */
-
-/* Fondo degradado */
 body { background: linear-gradient(180deg, #f3faf6 0%, #e9f6ee 100%); }
 
-/* Espacio alrededor del panel */
 main { padding: 28px 16px 56px; }
 
-/* PANEL blanco central */
 .panel {
   max-width: 1040px;
   margin: 0 auto;
@@ -16,7 +11,6 @@ main { padding: 28px 16px 56px; }
   box-shadow: 0 14px 40px rgba(0, 80, 40, 0.10);
 }
 
-/* Cabecera del panel con línea inferior */
 .panel-titulo {
   margin-bottom: 20px;
   padding-bottom: 12px;
@@ -24,13 +18,9 @@ main { padding: 28px 16px 56px; }
   text-align: center;
 }
 
-/* Título del panel */
 .panel-titulo .titulo-seccion { margin-bottom: 6px; }
-
-/* Sin rayita decorativa en este título */
 .panel-titulo .titulo-seccion::after { display: none; }
 
-/* Frase bajo el título */
 .panel-titulo p {
   max-width: 640px;
   margin: 0 auto;
@@ -39,10 +29,8 @@ main { padding: 28px 16px 56px; }
   color: var(--texto-suave);
 }
 
-/* Espacio sobre la nota de precios */
 .nota-precios { margin-top: 26px; }
 
-/* Dos columnas: lista de servicios a la izquierda e imagen a la derecha */
 .reserva {
   display: grid;
   grid-template-columns: 1fr 1.15fr;
@@ -50,14 +38,12 @@ main { padding: 28px 16px 56px; }
   align-items: start;
 }
 
-/* Lista vertical de servicios */
 .servicios {
   display: flex;
   flex-direction: column;
   gap: 14px;
 }
 
-/* Cada servicio es una tarjeta con botón de opción */
 .servicio {
   display: flex;
   align-items: flex-start;
@@ -70,20 +56,17 @@ main { padding: 28px 16px 56px; }
   transition: border-color 0.25s ease, background-color 0.25s ease, transform 0.25s ease;
 }
 
-/* Al pasar el cursor se resalta y se desplaza */
 .servicio:hover {
   border-color: var(--verde);
   background-color: #f4fbf6;
   transform: translateX(4px);
 }
 
-/* Servicio elegido: borde y fondo verdes */
 .servicio:has(input:checked) {
   border-color: var(--verde-oscuro);
   background-color: var(--menta-suave);
 }
 
-/* Botón de opción verde */
 .servicio input {
   flex-shrink: 0;
   width: 20px;
@@ -92,10 +75,8 @@ main { padding: 28px 16px 56px; }
   accent-color: var(--verde-oscuro);
 }
 
-/* El texto ocupa el espacio restante */
 .servicio-info { flex: 1; }
 
-/* Nombre del servicio con el precio a la derecha */
 .servicio-nombre {
   display: flex;
   align-items: baseline;
@@ -107,7 +88,6 @@ main { padding: 28px 16px 56px; }
   color: var(--verde-oscuro);
 }
 
-/* Etiqueta verde del precio */
 .precio {
   padding: 1px 12px;
   border-radius: 999px;
@@ -118,7 +98,6 @@ main { padding: 28px 16px 56px; }
   white-space: nowrap;
 }
 
-/* La descripción está oculta... */
 .servicio-descripcion {
   display: block;
   max-height: 0;
@@ -129,7 +108,6 @@ main { padding: 28px 16px 56px; }
   transition: max-height 0.3s ease, opacity 0.3s ease, margin 0.3s ease;
 }
 
-/* ...y aparece al pasar el cursor o elegir el servicio */
 .servicio:hover .servicio-descripcion,
 .servicio:has(input:checked) .servicio-descripcion {
   max-height: 110px;
@@ -137,7 +115,6 @@ main { padding: 28px 16px 56px; }
   opacity: 1;
 }
 
-/* IMAGEN: marco con borde doble, ligeramente girado */
 .vistas {
   position: sticky;
   top: 20px;
@@ -153,10 +130,8 @@ main { padding: 28px 16px 56px; }
   transition: transform 0.4s ease;
 }
 
-/* Se endereza y crece un poco al pasar el cursor */
 .vistas:hover { transform: rotate(0deg) scale(1.02); }
 
-/* Todas las imágenes se apilan en el mismo lugar, invisibles */
 .vista {
   position: absolute;
   inset: 0;
@@ -165,7 +140,6 @@ main { padding: 28px 16px 56px; }
   transition: opacity 0.35s ease;
 }
 
-/* La foto rellena el marco */
 .vista img {
   display: block;
   width: 100%;
@@ -174,10 +148,8 @@ main { padding: 28px 16px 56px; }
   transition: transform 0.8s ease;
 }
 
-/* Zoom suave al pasar el cursor */
 .vistas:hover img { transform: scale(1.06); }
 
-/* Nombre del servicio sobre la imagen */
 .vista figcaption {
   position: absolute;
   left: 0;
@@ -190,7 +162,6 @@ main { padding: 28px 16px 56px; }
   font-size: 1.6rem;
 }
 
-/* Solo se ve la imagen del servicio elegido */
 .reserva:has(input[value="relajante"]:checked) .vista-relajante,
 .reserva:has(input[value="terapeutico"]:checked) .vista-terapeutico,
 .reserva:has(input[value="linfatico"]:checked) .vista-linfatico,
@@ -199,7 +170,6 @@ main { padding: 28px 16px 56px; }
   opacity: 1;
 }
 
-/* PANTALLAS PEQUEÑAS: una columna y la imagen arriba */
 @media (max-width: 800px) {
   .reserva { grid-template-columns: 1fr; gap: 24px; }
 
@@ -214,7 +184,6 @@ main { padding: 28px 16px 56px; }
   .servicio:hover { transform: none; }
 }
 
-/* Móviles: imagen más baja */
 @media (max-width: 480px) {
   main { padding: 16px 10px 40px; }
   .vistas { height: 260px; border-radius: 20px; }

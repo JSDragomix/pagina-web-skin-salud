@@ -1,19 +1,13 @@
-/* OPINIONES: formulario y testimonios */
-
-/* Fondo de la página */
 body { background-color: #f2f7f4; }
 
-/* Ancho máximo del contenido */
 .opiniones {
   max-width: 1100px;
   margin: 0 auto;
   padding: 44px 5% 56px;
 }
 
-/* Separación entre las dos secciones */
 .opiniones section + section { margin-top: 56px; }
 
-/* FORMULARIO: tarjeta blanca centrada */
 .formulario-opinion {
   display: flex;
   flex-direction: column;
@@ -27,7 +21,6 @@ body { background-color: #f2f7f4; }
   box-shadow: 0 12px 30px rgba(0, 120, 40, 0.22);
 }
 
-/* Caja de texto del comentario */
 .formulario-opinion textarea {
   width: 100%;
   min-height: 110px;
@@ -42,14 +35,12 @@ body { background-color: #f2f7f4; }
   transition: border-color 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
 }
 
-/* Resaltado al escribir */
 .formulario-opinion textarea:focus {
   border-color: var(--verde-oscuro);
   background-color: #ffffff;
   box-shadow: 0 0 0 3px rgba(102, 204, 51, 0.25);
 }
 
-/* Botón Enviar */
 .formulario-opinion button {
   padding: 12px;
   border: 0;
@@ -63,13 +54,11 @@ body { background-color: #f2f7f4; }
   transition: background-color 0.25s ease, transform 0.2s ease;
 }
 
-/* Botón más oscuro al pasar el cursor */
 .formulario-opinion button:hover {
   background-color: var(--verde-oscuro);
   transform: translateY(-1px);
 }
 
-/* TESTIMONIOS: cuadrícula que se acomoda sola según el ancho */
 .testimonios {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -77,7 +66,6 @@ body { background-color: #f2f7f4; }
   margin-top: 30px;
 }
 
-/* Tarjeta de un testimonio */
 .testimonio {
   position: relative;
   display: flex;
@@ -91,13 +79,11 @@ body { background-color: #f2f7f4; }
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-/* La tarjeta se eleva al pasar el cursor */
 .testimonio:hover {
   transform: translateY(-5px);
   box-shadow: 0 14px 30px rgba(0, 60, 25, 0.18);
 }
 
-/* Comilla decorativa grande */
 .testimonio::before {
   content: "\201C";
   position: absolute;
@@ -109,21 +95,18 @@ body { background-color: #f2f7f4; }
   color: var(--menta);
 }
 
-/* Estrellas doradas */
 .estrellas {
   font-size: 1rem;
   letter-spacing: 2px;
   color: #e0a800;
 }
 
-/* Texto del testimonio en cursiva */
 .testimonio p {
   font-size: 0.95rem;
   font-style: italic;
   color: #33423a;
 }
 
-/* PANTALLAS PEQUEÑAS: menos relleno */
 @media (max-width: 600px) {
   .opiniones { padding: 32px 16px 44px; }
   .formulario-opinion { padding: 22px 18px; }

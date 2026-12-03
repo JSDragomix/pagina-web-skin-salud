@@ -1,26 +1,20 @@
 <!DOCTYPE html>
 <html lang="es">
-<!-- CABECERA: datos que el navegador usa pero que no se ven en la página -->
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>SkinSalud | Inicio</title>
-    <!-- Tipografías de Google Fonts (Kaushan Script, Playfair Display y Poppins) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&amp;family=Playfair+Display:ital,wght@1,400;1,500&amp;family=Poppins:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
-    <!-- Hojas de estilo: base (compartida) + la propia de esta página -->
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/inicio.css">
 </head>
-<!-- CUERPO: todo lo que se ve; el id "inicio" es el destino de la flecha de subir -->
 <body id="inicio">
-    <!-- ENCABEZADO: logo y menú de navegación -->
     <header class="encabezado">
         <div class="logo">
             <a href="index.html" aria-label="SkinSalud - volver al inicio"><img src="imagenes/logo.jpeg" width="1776" height="592" alt="SkinSalud"></a>
         </div>
-        <!-- Menú principal; aria-current marca la página donde estás -->
         <nav class="menu" aria-label="Navegación principal">
             <ul>
                 <li><a href="index.html" aria-current="page">Inicio</a></li>
@@ -32,14 +26,11 @@
         </nav>
     </header>
 
-    <!-- PORTADA: imagen de fondo con el título principal -->
     <section class="portada" aria-label="Presentación">
         <h1>Innovación y restauración celular al servicio de tu bienestar</h1>
     </section>
 
-    <!-- CONTENIDO PRINCIPAL -->
     <main class="contenedor">
-        <!-- MISIÓN -->
         <section class="mision">
             <h2 class="titulo-seccion">Nuestra misión</h2>
             <div class="tarjeta-mision">
@@ -47,18 +38,15 @@
             </div>
         </section>
 
-        <!-- HISTORIA -->
         <section class="historia">
             <span class="fecha-inicio">Desde el 15 de noviembre de 2016</span>
             <h2 class="titulo-seccion">Nuestra historia</h2>
             <p>Iniciamos operaciones con un propósito claro: El cuidado integral de la piel. Hoy la organización cuenta con una trayectoria consolidada en el sector estético. Nos destacamos por ofrecer soluciones avanzadas en restauración celular y rejuvenecimiento, con un enfoque profesional, ético y humano.</p>
         </section>
 
-        <!-- GALERÍA: carrusel de resultados -->
         <section class="galeria" aria-label="Galería de resultados">
             <h2 class="titulo-seccion">Resultados que hablan por sí solos</h2>
             <p class="subtitulo-seccion">Algunos de los cambios logrados por nuestros pacientes.</p>
-            <!-- CARRUSEL sin JavaScript: un botón de opción oculto por foto; la opción marcada decide qué fotos se ven -->
             <div class="carrusel">
                 <input type="radio" name="carrusel" id="diapositiva-1" class="carrusel-radio" checked>
                 <input type="radio" name="carrusel" id="diapositiva-2" class="carrusel-radio">
@@ -66,9 +54,7 @@
                 <input type="radio" name="carrusel" id="diapositiva-4" class="carrusel-radio">
                 <input type="radio" name="carrusel" id="diapositiva-5" class="carrusel-radio">
                 <input type="radio" name="carrusel" id="diapositiva-6" class="carrusel-radio">
-                <!-- Ventana del carrusel: recorta la pista de fotos -->
                 <div class="carrusel-ventana">
-                    <!-- Pista: las 6 fotos en fila (se desliza con CSS) -->
                     <div class="carrusel-pista">
                         <figure class="diapositiva"><img src="imagenes/galeria1.jpeg" alt="Resultado de tratamiento de volumen en labios" loading="lazy"></figure>
                         <figure class="diapositiva"><img src="imagenes/galeria2.jpeg" alt="Antes y después de tratamiento en la frente" loading="lazy"></figure>
@@ -77,7 +63,6 @@
                         <figure class="diapositiva"><img src="imagenes/galeria5.jpeg" alt="Masaje corporal con aceites" loading="lazy"></figure>
                         <figure class="diapositiva"><img src="imagenes/galeria6.jpeg" alt="Antes y después de tratamiento facial" loading="lazy"></figure>
                     </div>
-                    <!-- Flechas: cada par tiene dos labels que marcan el radio anterior y el siguiente (de la 6 se vuelve a la 1) -->
                     <div class="carrusel-flechas flechas-1">
                         <label for="diapositiva-6" class="carrusel-flecha anterior" aria-label="Anterior">&#10094;</label>
                         <label for="diapositiva-2" class="carrusel-flecha siguiente" aria-label="Siguiente">&#10095;</label>
@@ -107,7 +92,6 @@
         </section>
     </main>
 
-    <!-- PIE DE PÁGINA: universidad, lema, enlaces rápidos y créditos -->
     <footer class="pie">
         <div class="pie-contenido">
             <div class="pie-universidad">
@@ -141,11 +125,9 @@
             </div>
         </div>
 
-        <!-- Derechos reservados; el id "final" es el destino de la flecha de bajar -->
         <p class="pie-derechos" id="final">&copy; 2026 SkinSalud. Todos los derechos reservados.</p>
     </footer>
 
-    <!-- FLECHAS FLOTANTES: suben al inicio o bajan al final de la página -->
     <div class="flechas-pagina" role="group" aria-label="Desplazamiento de la página">
         <a class="flecha-pagina" href="#inicio" aria-label="Subir al inicio de la página" title="Subir">
             <svg viewBox="0 0 24 24"><path d="M5 15l7-7 7 7"/></svg>
